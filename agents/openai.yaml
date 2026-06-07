@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Intro Writing"
+  short_description: "Evidence-driven paper introduction drafting"
+  default_prompt: "Use $academic-intro-writing to draft or revise a research paper Introduction with a clear background-gap-challenge-solution-contribution logic."
